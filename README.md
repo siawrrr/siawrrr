@@ -1,20 +1,25 @@
+<div align="center">
 
+<!-- Stippled PROJECT.EXE Creation of Adam Banner -->
+<img src="-43.jpg" width="100%" style="border-radius: 12px;" alt="PROJECT.EXE creation of adam banner" />
+
+<br /><br />
 
 <!-- Animated Stark-Pink HUD Line -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2600&pause=900&color=FF69B4&center=true&vCenter=true&width=520&height=30&lines=%5B+SIA-OS+v2.06+%2F%2F+WEB-SHOOTER+DIAGNOSTICS+ONLINE+%5D;%5B+BUILDING+WEB+APPS%2C+3D+SCENES+%26+CV+EXPERIMENTS+%5D;%5B+STARK+INDUSTRIES+R%26D+LAB+%E2%80%94+BENGALURU+%5D" alt="HUD Status" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=13&duration=2600&pause=900&color=FF69B4&center=true&vCenter=true&width=540&height=28&lines=%5B+SIA-OS+v2.06+%2F%2F+FRONTEND+%E2%80%A2+SCRIPTING+%E2%80%A2+ROBOTICS+%5D;%5B+OPEN+TO+ENTRY-LEVEL+SWE+INTERNSHIPS+%26+BUILDER+COLLABS+%5D;%5B+AI+WORKFLOWS%3A+CLAUDE+%2F%2F+GEMINI+%2F%2F+ANTIGRAVITY+%5D" alt="HUD Status" />
 
 <br />
 
 <!-- Pixel Avatar + Title -->
-<img src="./picrew.jpg" width="350" style="border-radius: 50px;" alt="sanskriti avatar" />
+<img src="./picrew.jpg" width="120" style="border-radius: 16px;" alt="sanskriti avatar" />
 
-# 🕸️ sanskriti `//` siawrrr 🎀
+# 🕸️ sanskriti rana `//` siawrrr 
 
-**frontend & creative dev • 3d tinkerer • building cool stuff before 20**
+**frontend dev • python scripter • robotics & AI tinkerer**
 
-[![GitHub](https://img.shields.io/badge/GITHUB-SIAWRRR-181717?style=for-the-badge&logo=github&logoColor=ff69b4)](https://github.com/siawrrr)
-[![Blender](https://img.shields.io/badge/3D-BLENDER-181717?style=for-the-badge&logo=blender&logoColor=ff69b4)](#)
-[![Hackathons](https://img.shields.io/badge/STATUS-SHIPPING_CODE-181717?style=for-the-badge&logo=hackthebox&logoColor=ff69b4)](#)
+[![GitHub](https://img.shields.io/badge/GITHUB-SIAWRRR-161b22?style=for-the-badge&logo=github&logoColor=ff69b4)](https://github.com/siawrrr)
+[![Status](https://img.shields.io/badge/INTERNSHIPS-OPEN_TO_SWE-161b22?style=for-the-badge&logo=hackthebox&logoColor=ff1493)](#)
+[![Blender](https://img.shields.io/badge/3D-BLENDER-161b22?style=for-the-badge&logo=blender&logoColor=f8bbd0)](#)
 
 </div>
 
@@ -27,16 +32,17 @@
 
 ### 🪐 `about_me.exe`
 
-hey, i'm **sanskriti** — a 1st-year engineering student in bengaluru obsessed with turning late-night ideas into actual working software.
+hey, i'm **sanskriti** — a 1st-year B.Tech engineering student building interactive web interfaces, automation scripts, and hardware-curious software.
 
-- **what i build:** interactive React & TypeScript web apps, custom 3D scenes in **Blender**, and computer vision tools with **OpenCV & MediaPipe**.
-- **the vibe:** stark-tech engineering meets cozy y2k web design — clean architecture under the hood, fun micro-interactions on top.
-- **off-screen:** singing vocal covers, dancing, public speaking, and hanging out with my cat.
+- **current mission:** mastering core frontend fundamentals while shipping hands-on software & scripting projects.
+- **hardware & robotics:** expanding into robotics, hardware interfacing, and system mechanics (from assistive vision prototypes to interactive sensors).
+- **ai-native workflow:** orchestrating **Claude**, **Gemini**, and **Antigravity** to prototype fast, debug cleaner, and bridge design with code.
+- **looking for:** entry-level **software engineering internships** and collaborative builder teams.
 
 #### 📡 `currently_learning.log`
-- **DSA & Problem Solving** in Python & C++ *(5★ Python on HackerRank)*
-- **3D Character Rigging & NLA Animation** in Blender
-- **Real-time Computer Vision** pipelines & hackathon prototyping
+- **Frontend Architecture:** responsive UI engineering, SVG animations & DOM mechanics
+- **Robotics & Embedded Systems:** hardware interfacing, sensors & system mechanics
+- **Algorithmic Problem Solving:** Python & C data structures *(3★ Python on HackerRank)*
 
     </td>
     <td width="34%" align="center" valign="middle">
@@ -49,29 +55,29 @@ hey, i'm **sanskriti** — a 1st-year engineering student in bengaluru obsessed 
 
 <br />
 
-### 💻 `tech_stack`
+###  `arsenal`
 
-<!-- Blocky for-the-badge pills inspired by inspo #1, color-matched to dark + pink/red Stark palette -->
-![Python](https://img.shields.io/badge/PYTHON-161b22?style=for-the-badge&logo=python&logoColor=ff69b4)
-![C++](https://img.shields.io/badge/C++-161b22?style=for-the-badge&logo=cplusplus&logoColor=ff69b4)
-![C](https://img.shields.io/badge/C-161b22?style=for-the-badge&logo=c&logoColor=f8bbd0)
-![Java](https://img.shields.io/badge/JAVA-161b22?style=for-the-badge&logo=openjdk&logoColor=ff1493)
-![JavaScript](https://img.shields.io/badge/JAVASCRIPT-161b22?style=for-the-badge&logo=javascript&logoColor=ff69b4)
-![TypeScript](https://img.shields.io/badge/TYPESCRIPT-161b22?style=for-the-badge&logo=typescript&logoColor=ff69b4)
-
+**core languages & web**
+<br />
 ![HTML5](https://img.shields.io/badge/HTML5-161b22?style=for-the-badge&logo=html5&logoColor=ff1493)
 ![CSS3](https://img.shields.io/badge/CSS3-161b22?style=for-the-badge&logo=css3&logoColor=ff69b4)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-161b22?style=for-the-badge&logo=javascript&logoColor=ff69b4)
+![Python](https://img.shields.io/badge/PYTHON-161b22?style=for-the-badge&logo=python&logoColor=ff69b4)
+![C](https://img.shields.io/badge/C-161b22?style=for-the-badge&logo=c&logoColor=f8bbd0)
+![TypeScript](https://img.shields.io/badge/TYPESCRIPT-161b22?style=for-the-badge&logo=typescript&logoColor=ff69b4)
 ![React](https://img.shields.io/badge/REACT-161b22?style=for-the-badge&logo=react&logoColor=ff69b4)
-![TailwindCSS](https://img.shields.io/badge/TAILWINDCSS-161b22?style=for-the-badge&logo=tailwindcss&logoColor=f8bbd0)
-![Vite](https://img.shields.io/badge/VITE-161b22?style=for-the-badge&logo=vite&logoColor=ff69b4)
-![Flask](https://img.shields.io/badge/FLASK-161b22?style=for-the-badge&logo=flask&logoColor=ffffff)
-![FastAPI](https://img.shields.io/badge/FASTAPI-161b22?style=for-the-badge&logo=fastapi&logoColor=ff69b4)
-![MongoDB](https://img.shields.io/badge/MONGODB-161b22?style=for-the-badge&logo=mongodb&logoColor=ff69b4)
-![SQLite](https://img.shields.io/badge/SQLITE-161b22?style=for-the-badge&logo=sqlite&logoColor=f8bbd0)
 
+**ai & prompting workflows**
+<br />
+![Claude](https://img.shields.io/badge/CLAUDE-161b22?style=for-the-badge&logo=anthropic&logoColor=ff69b4)
+![Gemini](https://img.shields.io/badge/GEMINI-161b22?style=for-the-badge&logo=googlegemini&logoColor=ff1493)
+![Antigravity](https://img.shields.io/badge/ANTIGRAVITY-161b22?style=for-the-badge&logo=sparkles&logoColor=f8bbd0)
+
+**3d, vision & dev tools**
+<br />
 ![Blender](https://img.shields.io/badge/BLENDER-161b22?style=for-the-badge&logo=blender&logoColor=ff69b4)
-![Unity](https://img.shields.io/badge/UNITY-161b22?style=for-the-badge&logo=unity&logoColor=ffffff)
 ![OpenCV](https://img.shields.io/badge/OPENCV-161b22?style=for-the-badge&logo=opencv&logoColor=ff1493)
+![MediaPipe](https://img.shields.io/badge/MEDIAPIPE-161b22?style=for-the-badge&logo=google&logoColor=f8bbd0)
 ![Git](https://img.shields.io/badge/GIT-161b22?style=for-the-badge&logo=git&logoColor=ff1493)
 ![GitHub](https://img.shields.io/badge/GITHUB-161b22?style=for-the-badge&logo=github&logoColor=ff69b4)
 ![Vercel](https://img.shields.io/badge/VERCEL-161b22?style=for-the-badge&logo=vercel&logoColor=ffffff)
@@ -81,22 +87,21 @@ hey, i'm **sanskriti** — a 1st-year engineering student in bengaluru obsessed 
 ### 🕷️ `interactive_lab_logs` *(click to open)*
 
 <details>
-<summary><b>⚡ 01 // active workbench & builds</b></summary>
+<summary><b> 01 // featured builds & scripts</b></summary>
 <br />
 
-- **interactive web portfolios & music apps:** building custom-animated interfaces with SVG strokes, vinyl players, and OAuth flows.
-- **reaction_cam.py:** real-time macOS webcam meme-overlay tool powered by MediaPipe face/hand landmarks + OBS Virtual Camera.
-- **3d characters & cozy rooms:** sculpting, texturing, and rigging stylized characters in Blender.
+- **navrx (assistive vision prototype):** built with Python, YOLOv8, MiDaS depth estimation & OpenCV for real-time obstacle awareness.
+- **reaction_cam.py:** macOS real-time webcam meme-overlay script using MediaPipe face/hand landmarks + OBS Virtual Camera.
+- **interactive web & vinyl apps:** custom React/Vite and vanilla JS builds featuring animated SVG calligraphy, 3D room scenes, and OAuth flows.
 
 </details>
 
 <details>
-<summary><b>🏆 02 // side quests & milestones</b></summary>
+<summary><b>🤖 02 // robotics, hackathons & side quests</b></summary>
 <br />
 
-- 🎓 **B.Tech 1st Year** — balancing engineering labs with weekend builds
-- 💻 **Hackathons & Gameathons** — shipping rapid software prototypes from scratch (SIH, Hacktoberfest, Gameathon, Orchestrate)
-- ⭐ **5-Star Python** badge on HackerRank
+-  **Robotics & Systems:** exploring hardware interfacing, microcontrollers, and mechanical logic alongside software builds.
+-  **Hackathons:** shipped prototypes for Smart India Hackathon (SIH), Avishkar, Gameathon, Orchestrate & Hacktoberfest.
 
 </details>
 
@@ -104,4 +109,15 @@ hey, i'm **sanskriti** — a 1st-year engineering student in bengaluru obsessed 
 
 ### 📊 `languages_&_telemetry`
 
+<div align="center">
 
+<img src="./radar-stats.svg" width="100%" alt="language radar and telemetry" />
+
+<br /><br />
+
+<img src="./cyber-hands-footer.svg" width="100%" alt="cyber hands footer" />
+
+<br /><br />
+
+
+</div>
