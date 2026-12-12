@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Stippled PROJECT.EXE Creation of Adam Banner -->
-<img src="./-43.jpg" width="100%" style="border-radius: 12px;" alt="PROJECT.EXE creation of adam banner" />
+<!-- Stippled PROJECT.EXE Creation of Adam Banner (rename your file in repo to hands.jpg) -->
+<img src="hands.jpg" width="100%" alt="PROJECT.EXE creation of adam banner" />
 
 <br /><br />
 
@@ -11,7 +11,7 @@
 <br />
 
 <!-- Pixel Avatar + Title -->
-<img src="./picrew.jpg" width="120" style="border-radius: 16px;" alt="sanskriti avatar" />
+<img src="picrew.jpg" width="120" alt="sanskriti avatar" />
 
 # 🕸️ sanskriti rana `//` siawrrr 
 
@@ -25,7 +25,7 @@
 
 <br />
 
-<!-- Side-by-side Bio + Floating Pixel Space Astronaut -->
+<!-- Side-by-side Bio + Space Orbit Graphic -->
 <table>
   <tr>
     <td width="66%" valign="top">
@@ -46,7 +46,8 @@ hey, i'm **sanskriti** — a 1st-year B.Tech engineering student building intera
 
     </td>
     <td width="34%" align="center" valign="middle">
-      <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbW50Y2x6Y3B4Z2x5b3R6b3R6b3R6b3R6b3R6b3R6b3R6b3R6/3o7btZ3T6y3JTmjg4w/giphy.gif" width="210" alt="floating space astronaut" />
+      <!-- Upload your own astronaut.gif to the repo and use src="astronaut.gif", or use this reliable GitHub-hosted pixel space GIF -->
+      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Ringed%20Planet.png" width="150" alt="floating planet" />
       <br />
       <sub><code>// drifting in digital orbit</code></sub>
     </td>
@@ -97,7 +98,7 @@ hey, i'm **sanskriti** — a 1st-year B.Tech engineering student building intera
 </details>
 
 <details>
-<summary><b>🤖 02 // robotics, hackathons & side quests</b></summary>
+<summary><b> 02 // robotics, hackathons & side quests</b></summary>
 <br />
 
 -  **Robotics & Systems:** exploring hardware interfacing, microcontrollers, and mechanical logic alongside software builds.
@@ -107,17 +108,14 @@ hey, i'm **sanskriti** — a 1st-year B.Tech engineering student building intera
 
 <br />
 
-### 📊 `languages_&_telemetry`
+###  `languages_&_telemetry`
 
 <div align="center">
 
-<img src="./radar-stats.svg" width="100%" alt="language radar and telemetry" />
+<img src="radar-stats.svg" width="100%" alt="language radar and telemetry" />
 
 <br /><br />
 
-<img src="./cyber-hands-footer.svg" width="100%" alt="cyber hands footer" />
-
-<br /><br />
-
+<img src="cyber-hands-footer.svg" width="100%" alt="cyber hands footer" />
 
 </div>
