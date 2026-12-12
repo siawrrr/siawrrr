@@ -1,9 +1,4 @@
-<div align="center">
 
-<!-- Stippled PROJECT.EXE Creation of Adam Banner (rename your file in repo to hands.jpg) -->
-<img src="-43.jpg" width="100%" alt="PROJECT.EXE creation of adam banner" />
-
-<br /><br />
 
 <!-- Animated Stark-Pink HUD Line -->
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=13&duration=2600&pause=900&color=FF69B4&center=true&vCenter=true&width=540&height=28&lines=%5B+SIA-OS+v2.06+%2F%2F+FRONTEND+%E2%80%A2+SCRIPTING+%E2%80%A2+ROBOTICS+%5D;%5B+OPEN+TO+ENTRY-LEVEL+SWE+INTERNSHIPS+%26+BUILDER+COLLABS+%5D;%5B+AI+WORKFLOWS%3A+CLAUDE+%2F%2F+GEMINI+%2F%2F+ANTIGRAVITY+%5D" alt="HUD Status" />
