@@ -104,6 +104,5 @@ hey, i'm **sanskriti** — a 1st-year engineering student obsessed with turning 
 
 <br /><br />
 
-<sub><i>"part of the journey is the end — unless the build fails, then we debug."</i> 🕸️💗</sub>
 
 </div>
