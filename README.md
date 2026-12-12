@@ -5,7 +5,7 @@
 <br />
 
 <!-- Pixel Avatar + Title -->
-<img src="./picrew.jpg" width="150" style="border-radius: 30px;" alt="sanskriti avatar" />
+<img src="./picrew.jpg" width="250" style="border-radius: 50px;" alt="sanskriti avatar" />
 
 # 🕸️ sanskriti `//` siawrrr 
 **frontend & creative dev • 3d tinkerer • building cool stuff before 20**
@@ -40,14 +40,14 @@ hey, i'm **sanskriti** — a 1st-year engineering student obsessed with turning 
       <!-- Floating pixel astronaut / space animation -->
       <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbW50Y2x6Y3B4Z2x5b3R6b3R6b3R6b3R6b3R6b3R6b3R6b3R6/3o7btZ3T6y3JTmjg4w/giphy.gif" width="210" alt="floating space astronaut" />
       <br />
-      <sub><code>// drifting in digital orbit</code></sub>
+      <sub><code>// drifting </code></sub>
     </td>
   </tr>
 </table>
 
 <br />
 
-### 🛠️ `stark_arsenal // tech stack`
+###  `stark_arsenal /`
 
 <div align="center">
 
