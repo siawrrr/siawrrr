@@ -104,18 +104,4 @@ hey, i'm **sanskriti** — a 1st-year engineering student in bengaluru obsessed 
 
 ### 📊 `languages_&_telemetry`
 
-<div align="center">
 
-<!-- Custom Radar Chart + Stack Bars + 4-Column Telemetry Strip (inspired by inspo #2) -->
-<img src="./radar-stats.svg" width="100%" alt="language radar and telemetry" />
-
-<br /><br />
-
-<!-- Wireframe Cyber-Hands Footer (inspired by inspo #2) -->
-<img src="./cyber-hands-footer.svg" width="100%" alt="cyber hands footer" />
-
-<br /><br />
-
-<sub><i>"part of the journey is the end — unless the build fails, then we debug."</i> 🕸️💗</sub>
-
-</div>
