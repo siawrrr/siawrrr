@@ -106,11 +106,3 @@ hey, i'm **sanskriti** — a 1st-year B.Tech engineering student building intera
 ###  `languages_&_telemetry`
 
 <div align="center">
-
-<img src="radar-stats.svg" width="100%" alt="language radar and telemetry" />
-
-<br /><br />
-
-<img src="cyber-hands-footer.svg" width="100%" alt="cyber hands footer" />
-
-</div>
