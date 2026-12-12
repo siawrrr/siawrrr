@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Stippled PROJECT.EXE Creation of Adam Banner (rename your file in repo to hands.jpg) -->
-<img src="hands.jpg" width="100%" alt="PROJECT.EXE creation of adam banner" />
+<img src="-43.jpg" width="100%" alt="PROJECT.EXE creation of adam banner" />
 
 <br /><br />
 
