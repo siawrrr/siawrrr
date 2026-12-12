@@ -1,51 +1,29 @@
 <div align="center">
 
-# 🪐 sanskriti ✦🕷️✮⋆˙
+<!-- stark-pink HUD header -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=13&duration=2800&pause=1000&color=FF69B4&center=true&vCenter=true&width=480&height=28&lines=%5B+SIA-OS+v2.06+%2F%2F+WEB-SHOOTER+DIAGNOSTICS+ONLINE+%5D;%5B+STATUS%3A+CAFFEINATED+%26+COMPILING+IN+BLENDER+%5D;%5B+STARK+INDUSTRIES+INTERNSHIP+PENDING...+%5D" alt="HUD Status" />
 
-> *crafting intuitive web interfaces across digital orbits.*
+<br />
 
-<br/>
+<!-- pixel avatar + main title -->
+<img src="./picrew.jpg" width="135" style="border-radius: 16px;" alt="sanskriti pixel avatar" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1000&color=F472B6&center=true&vCenter=true&width=460&lines=web+developer+%26+creative+coder;exploring+front-end+architecture;learning+3d+workflows+in+blender;building+projects+at+hackathons)](https://git.io/typing-svg)
+# 🕸️ sanskriti `//` siawrrr 🎀
 
----
+**web dev • 3d tinkerer • building cool stuff before 20**
 
-</div>
-
-### 🪐 ✦ about me✮⋆˙
-*  **the mission:** actively levelling up my technical and creative toolkit before  20
-*  **design & tech:** exploring the intersection of frontend architecture, UI/UX interaction design, and 3D workflows to build intuitive, high-impact products.
-*  **languages & stack:** HTML5, CSS3, JavaScript, Python, C, mongoDB
-*  **mindset:** fast learner, constant explorer and always curious about emerging tech and creative media.
-
-<br/>
-
-### 🪐 ✦ current focus✮⋆˙
-*  **working on:** full-featured web applications with clean UI architectures and responsive layouts
-*  **exploring:** interactive 3D modeling and asset workflows using Blender
-*  **collaborating:** active in hackathons and open-source sprint teams
-
-<br/>
-
-### 🕸️ ✦ learning
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,react,tailwind,git,github,vscode,blender" alt="tech-stack" />
-</p>
-
-<br/>
-
-### 🌌 ✦ activity & metrics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=siawrrr&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b0e14&title_color=f472b6&icon_color=38bdf8&text_color=cbd5e1" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=siawrrr&theme=tokyonight&hide_border=true&background=0b0e14&fire=f472b6&ring=38bdf8&currStreakLabel=f472b6" alt="Streak Stats" />
-</div>
-
-<br/>
-
-<div align="center">
-
-✦ **[connect / reach out](https://github.com/siawrrr)** ✦
+[![GitHub](https://img.shields.io/badge/github-siawrrr-181717?style=flat-square&logo=github&logoColor=ff69b4)](https://github.com/siawrrr)
+[![Blender](https://img.shields.io/badge/3D-blender_5.0-181717?style=flat-square&logo=blender&logoColor=ff69b4)](#)
+[![Hackathons](https://img.shields.io/badge/mode-hackathon_sprint-181717?style=flat-square&logo=hackthebox&logoColor=ff69b4)](#)
 
 </div>
+
+<br />
+
+```text
+┌──[ STARK-NET // SUIT TELEMETRY ]───────────────────────────────────┐
+│  USER       ::  sanskriti (she/her)                                │
+│  BASE       ::  pune, in                                      │
+│  PROTOCOL   ::  frontend architecture + 3d scenes + cv experiments │
+│  CURRENTLY  ::  turning coffee & blender nodes into web apps       │
+└────────────────────────────────────────────────────────────────────┘
