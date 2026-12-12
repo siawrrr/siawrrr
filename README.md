@@ -1,9 +1,4 @@
-<div align="center">
 
-<!-- Dithered Cyber-Hands Top Banner -->
-<img src="./hands-banner.svg" width="100%" alt="cyber hands banner" />
-
-<br />
 
 <!-- Animated Stark-Pink HUD Line -->
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2600&pause=900&color=FF69B4&center=true&vCenter=true&width=520&height=30&lines=%5B+SIA-OS+v2.06+%2F%2F+WEB-SHOOTER+DIAGNOSTICS+ONLINE+%5D;%5B+BUILDING+WEB+APPS%2C+3D+SCENES+%26+CV+EXPERIMENTS+%5D;%5B+STARK+INDUSTRIES+R%26D+LAB+%E2%80%94+BENGALURU+%5D" alt="HUD Status" />
