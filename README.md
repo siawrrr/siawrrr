@@ -1,9 +1,3 @@
-<div align="center">
-
-<!-- Dithered Cyber-Hands Banner -->
-<img src="./hands-banner.svg" width="100%" alt="cyber hands banner" />
-
-<br />
 
 <!-- Animated Stark-Pink HUD Line -->
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2600&pause=900&color=FF69B4&center=true&vCenter=true&width=520&height=30&lines=%5B+SIA-OS+v2.06+%2F%2F+WEB-SHOOTER+DIAGNOSTICS+ONLINE+%5D;%5B+BUILDING+WEB+APPS%2C+3D+SCENES+%26+CV+EXPERIMENTS+%5D;%5B+STARK+INDUSTRIES+R%26D+LAB+%E2%80%94+BENGALURU+%5D" alt="HUD Status" />
@@ -32,11 +26,10 @@
 
 ### 🪐 `about_me.exe`
 
-hey, i'm **sanskriti** — a 1st-year engineering student in bengaluru obsessed with turning late-night ideas into actual working software.
+hey, i'm **sanskriti** — a 1st-year engineering student obsessed with turning late-night ideas into actual working software.
 
 - **what i build:** interactive React & TypeScript web apps, custom 3D scenes in **Blender**, and computer vision tools with **OpenCV & MediaPipe**.
-- **the vibe:** stark-tech engineering meets cozy y2k web design — clean architecture under the hood, fun micro-interactions on top.
-- **off-screen:** singing vocal covers, dancing, public speaking, and hanging out with my cat.
+
 
 #### 📡 `currently_learning.log`
 - **DSA & Problem Solving** in Python & C++ *(5★ Python on HackerRank)*
@@ -82,7 +75,7 @@ hey, i'm **sanskriti** — a 1st-year engineering student in bengaluru obsessed 
 ### 🕷️ `interactive_lab_logs` *(click to open)*
 
 <details>
-<summary><b>⚡ 01 // active workbench & builds</b></summary>
+<summary><b⚡ 01 // active workbench & builds</b></summary>
 <br />
 
 - **interactive web portfolios & music apps:** building custom-animated interfaces with SVG strokes, vinyl players, and OAuth flows.
@@ -92,11 +85,11 @@ hey, i'm **sanskriti** — a 1st-year engineering student in bengaluru obsessed 
 </details>
 
 <details>
-<summary><b>🏆 02 // side quests & milestones</b></summary>
+<summary><b> 02 // side quests & milestones</b></summary>
 <br />
 
-- 🎓 **B.Tech 1st Year** — balancing engineering labs with weekend builds
-- 💻 **Hackathons & Gameathons** — shipping rapid software prototypes from scratch
+-  **B.Tech 1st Year** — balancing engineering labs with weekend builds
+-  **Hackathons & Gameathons** — shipping rapid software prototypes from scratch
 - ⭐ **5-Star Python** badge on HackerRank
 
 </details>
