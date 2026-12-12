@@ -6,7 +6,7 @@
 <br />
 
 <!-- Pixel Avatar + Title -->
-<img src="./picrew.jpg" width="120" style="border-radius: 16px;" alt="sanskriti avatar" />
+<img src="./picrew.jpg" width="350" style="border-radius: 50px;" alt="sanskriti avatar" />
 
 # 🕸️ sanskriti `//` siawrrr 🎀
 
