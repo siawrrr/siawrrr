@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Stippled PROJECT.EXE Creation of Adam Banner -->
-<img src="-43.jpg" width="100%" style="border-radius: 12px;" alt="PROJECT.EXE creation of adam banner" />
+<img src="./-43.jpg" width="100%" style="border-radius: 12px;" alt="PROJECT.EXE creation of adam banner" />
 
 <br /><br />
 
