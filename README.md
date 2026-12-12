@@ -7,8 +7,7 @@
 <!-- Pixel Avatar + Title -->
 <img src="./picrew.jpg" width="150" style="border-radius: 30px;" alt="sanskriti avatar" />
 
-# 🕸️ sanskriti `//` siawrrr 🎀
-
+# 🕸️ sanskriti `//` siawrrr 
 **frontend & creative dev • 3d tinkerer • building cool stuff before 20**
 
 [![GitHub](https://img.shields.io/badge/github-siawrrr-181717?style=flat-square&logo=github&logoColor=ff69b4)](https://github.com/siawrrr)
